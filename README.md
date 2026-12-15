@@ -1,6 +1,6 @@
 # LLM Agent Security: Deterministic PEP, RASR Guard & Groq Prototype
 
-Repository for **Ankur Bang** (`mr.ankurbang@gmail.com`) — [github.com/ankurbang](https://github.com/ankurbang).
+
 
 ## Structure
 - `paper/main.tex` — LaTeX paper covering threats, defenses, evaluation metrics, Residual Argument and Sink Risk (RASR), and reference architecture.
