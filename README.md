@@ -3,7 +3,7 @@
 
 
 ## Structure
-- `paper/main.tex` — LaTeX paper covering threats, defenses, evaluation metrics, Residual Argument and Sink Risk (RASR), and reference architecture.
+.
 - `src/agent_guard/pep.py` — Deterministic Policy Enforcement Point (PEP), provenance tracking, RASR argument/sink checks, and memory guard with snapshot/rollback.
 - `src/agent_guard/groq_agent.py` — Quarantined reader and privileged planner wired to the Groq SDK.
 - `api/evaluate.py` — Vercel Python serverless endpoint (`/api/evaluate`).
